@@ -23,9 +23,6 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # Add common definitions for Qualcomm
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
 
-# GameBar Performance Overlay
-$(call inherit-product-if-exists, packages/apps/GameBar/gamebar.mk)
-
 # API
 PRODUCT_SHIPPING_API_LEVEL := 30
 
@@ -475,9 +472,6 @@ PRODUCT_PACKAGES += \
 # Touchscreen
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
-
-# TouchServices
-$(call inherit-product, packages/apps/TouchServices/touchservice.mk)
 
 # Ueventd
 PRODUCT_COPY_FILES += \
