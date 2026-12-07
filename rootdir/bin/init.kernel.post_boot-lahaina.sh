@@ -175,8 +175,8 @@ echo 1 > /sys/devices/system/cpu/cpu7/core_ctl/nr_prev_assist_thresh
 echo 0 > /sys/devices/system/cpu/cpu0/core_ctl/enable
 
 # Setting b.L scheduler parameters
-echo 80 85 > /proc/sys/kernel/sched_upmigrate
-echo 65 70 > /proc/sys/kernel/sched_downmigrate
+echo 75 80 > /proc/sys/kernel/sched_upmigrate
+echo 60 65 > /proc/sys/kernel/sched_downmigrate
 echo 85 > /proc/sys/kernel/sched_group_upmigrate
 echo 70 > /proc/sys/kernel/sched_group_downmigrate
 echo 1 > /proc/sys/kernel/sched_walt_rotate_big_tasks
@@ -209,7 +209,7 @@ echo 1 > /sys/devices/system/cpu/cpufreq/policy0/schedutil/pl
 if [ $rev == "1.0" ]; then
 	echo "0:1382800 4:1497600" > /sys/devices/system/cpu/cpu_boost/input_boost_freq
 else
-	echo "0:1305600 4:1555200" > /sys/devices/system/cpu/cpu_boost/input_boost_freq
+	echo "0:1497600 4:1766400" > /sys/devices/system/cpu/cpu_boost/input_boost_freq
 fi
 echo 120 > /sys/devices/system/cpu/cpu_boost/input_boost_ms
 
